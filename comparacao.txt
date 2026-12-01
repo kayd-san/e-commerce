@@ -1,0 +1,3 @@
+Entrega contínua: o sistema prepara a versão, mas a publicação em produção depende de aprovação manual.
+Implantação contínua: a publicação em produção acontece automaticamente após os testes serem aprovados.
+Neste projeto, a tag v1.0.0 representa a aprovação manual e a v1.0.1 representa a implantação automática.
